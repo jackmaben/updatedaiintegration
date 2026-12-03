@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script src="../_runtime/open-from-disk.js" data-key="fd300bde-3ad3-43a1-ae5b-568a1883bed4"></script>
 <meta charset="UTF-8" />
 <script>document.documentElement.className+=' js';</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -90,6 +90,13 @@
 .ncs-txt h2 a{color:#101a33;text-decoration:none;background:linear-gradient(90deg,oklch(52% .19 262),oklch(55% .22 310));background-size:0 3px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .4s}
 .ncs-txt h2 a:hover{background-size:100% 3px}
 .ncs-txt p{color:#43506b;font-size:17px;line-height:1.7;margin:0 0 20px;text-wrap:pretty}
+.ncs-out-h{margin:0 0 10px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#101a33}
+.ncs-out{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:9px}
+.ncs-out li{--c:oklch(52% .19 262);display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;color:#2d3a55;font-size:16px;font-weight:600;line-height:1.5}
+.ncs-out li:nth-child(2){--c:oklch(50% .15 150)}.ncs-out li:nth-child(3){--c:oklch(52% .2 300)}.ncs-out li:nth-child(4){--c:oklch(50% .16 220)}.ncs-out li:nth-child(5){--c:oklch(52% .2 340)}.ncs-out li:nth-child(6){--c:oklch(48% .15 180)}.ncs-out li:nth-child(7){--c:oklch(48% .2 280)}.ncs-out li:nth-child(8){--c:oklch(52% .16 60)}
+.ncs-out li::before{content:"\2713";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:11px;font-weight:800;margin-top:1px}
+.ncs-out-h a{color:inherit;text-decoration:underline;text-decoration-color:oklch(70% .12 262);text-underline-offset:4px}.ncs-out-h a:hover{color:oklch(48% .19 262)}
+.ncs-out b{color:var(--c);font-weight:800}
 .ncs-chan{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .ncs-chan span{--c:oklch(56% .19 262);display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));font-weight:700;font-size:14px;color:#101a33}
 .ncs-chan span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
@@ -157,6 +164,8 @@
 <div class="ncs-txt reveal" style="--d:.12s"><span class="ncs-k">Case study · AI &amp; Agentic</span>
 <h2 id="nemo-case-study-h"><a href="nemo-conversational-ai-custom-llm-platform-case-study.html">Reimagining Conversational AI with Custom LLMs &amp; End-to-End AI Agent Management</a></h2>
 <p>We developed Nemo, a centralized and modular chatbot management platform with dedicated interfaces for platform administrators and business users. The system allows for end-to-end bot lifecycle management, from onboarding and training to live deployment and analytics.</p>
+<h3 class="ncs-out-h"><a href="nemo-conversational-ai-custom-llm-platform-case-study.html#outcomes">Nemo Outcomes &amp; Impact</a></h3>
+<ul class="ncs-out"><li>Launch agents in minutes, not months</li><li><span><b>75%</b> faster time to deploy</span></li><li>One unified platform instead of scattered tools</li><li>Deploy anywhere customers already are</li><li><span><b>55%</b> fewer routine support queries handled manually</span></li><li><span><b>30%</b> higher answer accuracy within the first quarter</span></li><li>Enterprise-ready security and compliance</li><li>Flexibility to go beyond pre-built models</li></ul>
 <div class="ncs-chan"><span>Websites</span><span>WhatsApp</span><span>Slack</span><span>Microsoft Teams</span></div>
 <div class="ncs-stack"><span>Built with:</span><i style="--h:215">React.js</i><i style="--h:150">Node.js</i><i style="--h:300">Lamatic.ai</i><i style="--h:262">MongoDB</i></div>
 <div class="ncs-act"><a class="cta-btn primary" href="nemo-conversational-ai-custom-llm-platform-case-study.html">View Nemo Case Study <span class="arrow">→</span></a><a class="ncs-live" href="https://www.gonemo.ai/" target="_blank" rel="noopener">gonemo.ai <span aria-hidden="true">&#8599;</span></a></div>
